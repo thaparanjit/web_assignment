@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style_index.css">
+</head>
+<body>
+
+<header>
+    <h1>Ranjit Thapa</h1> 
+    <p>Computer Engineer Student who loves building web applications</p>
+    <nav>
+            <a href="#about">About</a> |
+            <a href="#education">Education</a> |
+            <a href="#interests">Interests</a> |
+            <a href="#contact">Contact</a>    
+    </nav>
+</header>
+
+<main>
+    <section id="about">
+        <h2>About Me</h2>
+        <img src="IMG_6318.JPEG" alt="Profile Picture" width="200" height="200">
+        <p>I am a third-year computer engineer student. I enjoy solving problems with code and I am learning web development this semester. In my free time I like music and football.</p>
+        <p> Visit this <a href="https://github.com/dashboard rel="noopener">github link </a> for the best resources to learn HTML. </p>
+    </section>
+
+    <section id="education">
+        <h2>Education</h2>
+        <table border="1">
+            <tr>
+                <th>Level</th>
+                <th>Institution</th>
+                <th>Year</th>
+            </tr>
+            <tr>
+                <td>Bachelor (running)</td>
+                <td>ACEM</td>
+                <td>2024 - Present</td>
+            </tr>
+            <tr>
+                <td>Higher Secondary Education</td>
+                <td>Omega INT'L College</td>
+                <td>2022 - 2024</td>
+            </tr>
+            <tr>
+                <td>SEE</td>
+                <td>Gladstone Academy</td>
+                <td>2022</td>
+            </tr>
+        </table>
+    </section>
+<section id="interests">
+        <h2>Interests And Goals</h2>
+        <h3>My Hobbies</h3>
+        <ul>
+            <li>Playing Games</li>
+            <li>Reading books</li>
+            <li>Travelling</li>
+        </ul>
+        <h3>My Goals This Semester</h3>
+        <ol>
+            <li>Build a portfolio website</li>
+            <li>Learn JavaScript </li>
+            <li>Finish the web development project on time</li>
+        </ol>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <form action="#" method="post">
+            <p>
+                <label for="cname">Name:</label>
+            <input type="text" id="cname" name="name" required>
+            </p>
+            <p>
+                <label for="cemail">Email:</label>
+                <input type="email" id="cemail" name="email" required>
+            </p>
+            <p>
+                <label for="cphone"></label>Phone:</label>
+                <input type="tel" id="cphone" name="phone" pattern="[0-9]{10}" required>
+            </p>
+            <fieldset>
+                <legend>Gender:</legend>
+                <input type="radio" id="Gender1" name="Gender" value="program1" required >
+                <label for="program1">Male</label>
+                <input type="radio" id="Gender2" name="Gender" value="program2">
+                <label for="program2">Female</label>
+                <input type="radio" id="Gender3" name="Gender" value="program3">
+                <label for="program3">Other</label>
+                </select>
+            </fieldset>
+            <p>
+                <label for="program">Program:</label>
+                <select id="program" name="program" required>
+                    <option value="program1">-- Select --</option>
+                    <option value="program1">BCT</option>
+                    <option value="program2">BEI</option>
+                    <option value="program3">BEL</option>
+                </select>
+            </p>
+            <fieldset>
+                <legend>Interests:</legend>
+                <input type="checkbox" id="interest1" name="interest" value="interest1">
+                <label for="interest1">Web Development</label>
+                <input type="checkbox" id="interest2" name="interest" value="interest2">
+                <label for="interest2">Data Science</label>
+                <input type="checkbox" id="interest3" name="interest" value="interest3">
+                <label for="interest3">Machine Learning</label>
+            </fieldset>
+            <p>
+                <label for="cmessage">Message:</label>
+                <textarea id="cmessage" name="message" rows="4"></textarea>
+            </p>
+
+            <button type="submit">Send</button>
+        </form>
+    </section>
+</main>
+</body>
+<footer>
+    <p>&copy; 2026 Ranjit Thapa| <a href="#top">Back to Top</a></p>
+</footer>
+</html>
