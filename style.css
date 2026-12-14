@@ -1,0 +1,196 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eef2f7;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #0b5660;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+header h1 {
+    font-size: 30px;
+    margin-bottom: 5px;
+}
+
+header p {
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+nav {
+    margin-top:25px;
+}
+
+nav a {
+    color: rgb(251, 251, 251);
+    text-decoration: none;
+    margin: 15px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #09fa68;
+}
+
+
+main {
+    width: 90%;
+    max-width: 850px ;
+    margin: 25px auto;
+    padding: 20px;
+}
+
+section {
+    background-color: white;
+    padding: 30px;
+    margin-bottom: 20px;
+    border: 1.2px solid #302bab;
+    border-radius: 15px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+section h2 {
+    color: #0d1c63;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+
+
+#about img {
+    display: block;
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin: 10px 0 15px;
+}
+
+#about p {
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+#about a {
+    color: #2a2691;
+}
+
+#education table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+#education th {
+    background-color: #274b50;
+    color: white;
+    text-align: center;
+}
+
+#education th,
+#education td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center 
+}
+
+#interests h3 {
+    color: #6a739a;
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+#interests ul,
+#interests ol {
+    padding-left: 25px;
+    font-size: 15px;
+}
+
+#contact form {
+    width: 100%;
+}
+
+#contact p {
+    margin-bottom: 15px;
+}
+
+#contact label {
+    display: block;
+    font-size: 15px;
+    margin-bottom: 3px;
+}
+
+#contact input[type="text"],
+#contact input[type="email"],
+#contact input[type="tel"],
+#contact select,
+#contact textarea {
+    width: 100%;
+    padding: 7px;
+    border: 1px solid #bbb;
+    border-radius: 4px;
+    font-size: 15px;
+}
+
+#contact fieldset {
+    border: 1px solid #ccc;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+#contact legend {
+    font-size: 14px;
+    padding: 0 5px;
+}
+
+#contact input[type="radio"],
+#contact input[type="checkbox"] {
+    margin-right: 4px;
+}
+
+#contact fieldset label {
+    display: inline;
+    margin-right: 8px;
+}
+
+#contact textarea {
+    resize: vertical;
+}
+
+#contact button {
+    background-color: #0b4c60;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#contact button:hover {
+    background-color: #426b9e;
+}
+
+
+footer {
+    background-color: #d9e3f3;
+    color: #333;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+footer a {
+    color: #0a0d12;
+}
+
